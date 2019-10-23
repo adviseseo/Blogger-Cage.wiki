@@ -1,0 +1,1 @@
+https://www.bloggercage.com/schema-markup/
